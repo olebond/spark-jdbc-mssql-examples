@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "name": "Example Canceled Show",
+    "original_name": "Example Canceled Show",
+    "overview": "Sample record for a canceled TV show.",
+    "tagline": "",
+    "in_production": false,
+    "status": "Canceled",
+    "original_language": "en",
+    "first_air_date": "2020-01-01",
+    "last_air_date": "2020-06-01",
+    "number_of_episodes": 12,
+    "number_of_seasons": 1,
+    "poster_path": "/poster1.jpg",
+    "vote_average": 7.2,
+    "vote_count": 150,
+    "popularity": 8.4,
+    "origin_country": "US"
+  },
+  {
+    "id": 2,
+    "name": "Example Long Running Show",
+    "original_name": "Example Long Running Show",
+    "overview": "Sample record for a long running show.",
+    "tagline": "",
+    "in_production": true,
+    "status": "Returning Series",
+    "original_language": "en",
+    "first_air_date": "2015-03-10",
+    "last_air_date": "",
+    "number_of_episodes": 140,
+    "number_of_seasons": 8,
+    "poster_path": "/poster2.jpg",
+    "vote_average": 8.1,
+    "vote_count": 500,
+    "popularity": 4.1,
+    "origin_country": "GB"
+  }
+]
